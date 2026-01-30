@@ -1,3 +1,4 @@
 .env.administrativo
 .env.cliente
 .env.vendedor
+.env.jefatura
